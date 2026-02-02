@@ -1,0 +1,126 @@
+/* Base */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Verdana, sans-serif;
+  font-size: 16px;
+  line-height: 150%;
+  color: #000;
+  background: #fff;
+}
+
+/* Bloc principal centré 960px */
+.main {
+  width: 960px;
+  margin: 0 auto;
+}
+
+/* Couleurs “thème” (variables optionnelles) */
+:root {
+  --red: #e61a23;
+  --lightgrey: lightgrey;
+  --grey: grey;
+  --white: #fff;
+  --black: #000;
+}
+
+/* Titres */
+h1 {
+  font-size: 32px;
+  margin: 0;
+}
+
+h3 {
+  font-size: 20px;
+  margin: 16px 0 8px;
+  color: var(--red);
+  border-bottom: 1px solid var(--red);
+  width: 100%;
+}
+
+h4 {
+  font-size: 18px;
+  margin: 14px 0 8px;
+  text-decoration: underline;
+}
+
+/* Exemple entête */
+header {
+  /* si tu veux utiliser les couleurs principales */
+  /* background: var(--white); */
+  /* border-bottom: 1px solid var(--lightgrey); */
+  padding: 10px 0;
+}
+
+a {
+  color: var(--red);
+  text-decoration: none;
+}
+strong {
+  color: var(--red);
+}
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+ul li {
+  position: relative;
+  padding-left: 1.6em;
+}
+ul li::before {
+  content: "👍";
+  position: absolute;
+  left: 0;
+}
+footer {
+  background-color: var(--red);
+  text-align: center;
+  color: var(--white);
+}
+/* Table “comparatif” comme l’image */
+.table-compare {
+  width: 100%;
+  border: 2px solid var(--red); /* bordure rouge */
+  border-collapse: collapse;
+  background: var(--white);
+  box-shadow: 0 10px 18px var(--black, 0, 0, 0.35);
+}
+
+.table-compare thead th {
+  background: var(--red); /* bandeau rouge */
+  color: var(--white);
+  font-weight: 700;
+  padding: 10px 14px;
+  text-align: right; /* titres à droite */
+  white-space: nowrap;
+}
+
+.table-compare thead th:first-child {
+  text-align: left; /* cellule vide à gauche */
+}
+
+.table-compare tbody td {
+  padding: 10px 14px;
+  vertical-align: middle;
+}
+
+.table-compare tbody td:first-child {
+  text-align: left;
+}
+
+.table-compare tbody td:nth-child(2),
+.table-compare tbody td:nth-child(3) {
+  text-align: center; /* icônes centrées */
+  font-weight: 800;
+  font-size: 22px;
+  width: 140px;
+}
+
+/* Couleurs des symboles */
+.table-compare .ok {
+  color: green;
+} /* vert */
+.table-compare .no {
+  color: var(--red);
+} /* rouge */

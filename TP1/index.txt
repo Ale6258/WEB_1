@@ -1,0 +1,71 @@
+
+
+Le resto-U 100% digital
+Accueil
+
+    Accueil
+    Menus et repas
+    Connexion
+
+Finies les interminables files d'attente qui s'étiraient jusqu'à l'extérieur des bâtiments.
+
+Inspirées du système click-and-collect des grandes enseignes de la restauration rapide, les commandes du Resto-U sont désormais digitalisées pour un repas 2.0 !
+eResto-U, qu'est-ce que c'est ?
+
+Pour permettre à tous de bénéficier, malgré les conditions sanitaires, d'un repas pris dans les meilleures conditions, le CROUS de l'Université de Franche-Comté s'est associé avec le Département d'Informatique des Systèmes Complexes (DISC) de l'Institut FEMTO-ST pour proposer une solution innovante et disruptive de prise de repas pour les étudiants.
+
+Les brillants chercheurs de l'Université de Franche-Comté ont ainsi mis au point un protocole compatible avec les mesures sanitaires COVID-19 pour le service des repas au CROUS. Ce protocole s'appuie sur une application numérique simple et efficace, développée avec les dernières technologies à la mode.
+
+Le fonctionnement de eResto-U
+Les avantages de eResto-U
+Un partenariat 100% Franc-Comtois
+
+Comment fonctionne eResto-U ?
+
+    A l'arrivée au restaurant universitaire, vous pouvez soit commander sur une borne à l'entrée, soit depuis votre smartphone avec l'application eResto-U, soit depuis le site web du service. Dans tous les cas, votre login et mot de passe ENT de l'université seront utilisés pour vous authentifier.
+    Durant la commande, vous choisissez, en fonction de votre statut, la formule à laquelle vous avez droit, et composez votre plateau tranquillement, sans stress. Une fois votre choix effectué, la préparation du plateau débute.
+    Vous pouvez ensuite rejoindre directement la salle pour vous installer le temps que votre plateau soit prêt.
+    Quand le plateau est prêt, le numéro de votre commande est appelé et il apparaît sur l'écran récapitulant les commandes en attente de récupération. Si vous avez commandé avec l'application mobile, une notification apparaîtra sur votre appareil.
+    Votre carte multi-services vous permet de récupérer votre commande en toute autonomie dans les box sécurisés et intelligents qui maintiennent votre plat au chaud.
+    Une fois votre repas terminé, vous déposez votre plateau sur la desserte en quittant le restaurant.
+
+Avantages de eResto-U
+
+Ce système présente plusieurs avantages pour ses usagers...
+
+    Pas de file d'attente, ni pour choisir ses plats, ni à la caisse : les distances de sécurité sont respectées.
+    Pas de bousculade dues aux nombreuses hésitations devant le large choix de mets raffinés offerts par le Resto-U.
+    Un temps de service raccourci, qui garantit un repas chaud qui n'attend pas avant d'être consommé.
+    Une visualisation des plats disponibles en temps réel.
+    Des informations détaillées sur les menus avec, en plus des traditionnelles informations nutritives, le bilan carbone de votre plateau.
+    Un historique précis de vos mémorables repas pris au Resto U.
+
+...tout comme pour le CROUS !
+
+    Réorganisation des espaces dans les locaux du resto, ce qui permet ainsi d'augmenter la capacité d'accueil pour permettre au plus grand nombre d'être dans des conditions optimales pour les repas.
+    Création d'emplois étudiants supplémentaires pour la préparation des commandes icone point interrogation (dans la limite d'un budget en baisse constante).
+
+Une technologie à la pointe grâce au partenariat avec le DISC de FEMTO-ST
+
+L'application intègre d'ores et déjà un composant évolué d'intelligence artificielle, développé au sein du Département Informatique des Systèmes Complexes de FEMTO-ST, qui sera capable de pré-remplir votre plateau du jour sur la base de vos choix.
+
+Un puissant outil d'aide à la décision
+
+Pour vous aider à suivre votre régime, ou contrôler votre bilan carbone, chaque commande récapitule son apport énergétique journalier, ainsi que son empreinte carbone. Si vous suivez un régime particulier, ou si vous vous fixez un objectif de réduction de vos émissions de CO2, l'application mobile est en mesure de composer automatiquement votre plateau pour vous accompagner dans l'atteinte de vos objectifs.
+
+Sécurité et données personnelles
+
+Le CROUS collecte des données sur les repas pris, à des fins de statistiques, indépendamment des individus. En d'autres termes, il n'est pas question d'enregistrer les habitudes alimentaires personnelles des usagers du CROUS et encore moins de les vendre à des géants de la restauration qui sont de vrais clowns.
+Pour résumer...
+
+eResto-U n'a que des avantages !
+
+	L'ancien Resto U 	Notre eResto-U
+Manger un bon repas 		
+Ne pas poireauter dans une file d'attente 		
+Réserver son repas pour être sûr d'avoir ce que l'on veut 		
+Connaître et maîtriser son empreinte carbone 		
+
+N'attendez plus pour passer commande !
+
+Licence Informatique - Février 2023 - Université de Franche-Comté - CROUS de Franche-Comté
